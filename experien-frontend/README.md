@@ -2,7 +2,7 @@
 
 An online learning platform designed to provide industry-specific professional training through structured courses and an interactive learning experience.
 
-**Live Application:** https://experien.vercel.app/
+**Live Application:** https://experien.online
 
 ## Overview
 
